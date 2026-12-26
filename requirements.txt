@@ -1,0 +1,5 @@
+# Runtime frontend ringan aplikasi ADHD Task Lister
+# Inferensi model Qwen2.5-1.5B-Instruct + LoRA berjalan remote di Google Colab (FastAPI).
+
+streamlit==1.69.0
+requests==2.34.2
